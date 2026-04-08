@@ -1,0 +1,77 @@
+/* SoftAngeles React Booking Widget — Default Styles */
+.sa-bw-root {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  max-width: 480px;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+}
+.sa-bw-header {
+  padding: 24px 24px 16px;
+  background: linear-gradient(135deg, var(--sa-bw-primary, #6366f1), color-mix(in srgb, var(--sa-bw-primary, #6366f1), #000 20%));
+  color: #fff;
+}
+.sa-bw-title { margin: 0; font-size: 22px; font-weight: 700; }
+.sa-bw-subtitle { margin: 6px 0 0; font-size: 14px; opacity: 0.85; }
+.sa-bw-steps { display: flex; align-items: center; gap: 8px; margin-top: 14px; font-size: 12px; }
+.sa-bw-step { opacity: 0.5; font-weight: 500; }
+.sa-bw-step-active { opacity: 1; }
+.sa-bw-step-divider { opacity: 0.4; }
+.sa-bw-body { padding: 20px 24px 24px; }
+
+/* Calendar */
+.sa-bw-calendar-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.sa-bw-calendar-title { font-weight: 600; font-size: 15px; color: #1f2937; }
+.sa-bw-calendar-nav { background: none; border: 1px solid #e5e7eb; border-radius: 8px; width: 32px; height: 32px; cursor: pointer; font-size: 14px; color: #6b7280; display: flex; align-items: center; justify-content: center; }
+.sa-bw-calendar-nav:hover { background: #f9fafb; }
+.sa-bw-calendar-weekdays { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; margin-bottom: 4px; }
+.sa-bw-calendar-weekday { text-align: center; font-size: 11px; font-weight: 600; color: #9ca3af; padding: 4px; text-transform: uppercase; }
+.sa-bw-calendar-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; }
+.sa-bw-calendar-loading { grid-column: span 7; text-align: center; padding: 40px; color: #9ca3af; font-size: 14px; }
+.sa-bw-calendar-day { position: relative; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; border: none; background: none; border-radius: 10px; font-size: 14px; cursor: pointer; font-weight: 500; color: #374151; transition: all 0.15s; }
+.sa-bw-calendar-day-disabled { color: #d1d5db; cursor: default; }
+.sa-bw-calendar-day-available:hover { background: #f3f4f6; }
+.sa-bw-calendar-day-selected { color: #fff !important; font-weight: 700; }
+.sa-bw-calendar-day-today { font-weight: 700; }
+.sa-bw-calendar-dot { position: absolute; bottom: 4px; left: 50%; transform: translateX(-50%); width: 4px; height: 4px; border-radius: 50%; }
+
+/* Time Slots */
+.sa-bw-time-section { margin-top: 20px; border-top: 1px solid #f3f4f6; padding-top: 16px; }
+.sa-bw-date-display { font-size: 13px; color: #6b7280; margin: 0 0 12px; }
+.sa-bw-slots-label { font-size: 13px; font-weight: 600; color: #374151; margin: 0 0 10px; }
+.sa-bw-slots-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.sa-bw-slots-loading, .sa-bw-slots-empty { text-align: center; padding: 20px; color: #9ca3af; font-size: 14px; }
+.sa-bw-slot { padding: 10px 8px; border: 1px solid #e5e7eb; border-radius: 8px; background: #fff; cursor: pointer; font-size: 13px; font-weight: 500; color: #374151; transition: all 0.15s; }
+.sa-bw-slot:hover { border-color: var(--sa-bw-primary, #6366f1); color: var(--sa-bw-primary, #6366f1); }
+.sa-bw-slot-selected { color: #fff !important; border-color: transparent !important; }
+
+/* Form */
+.sa-bw-form { display: flex; flex-direction: column; gap: 14px; }
+.sa-bw-selected-info { display: flex; align-items: center; gap: 12px; padding: 10px 14px; background: #f3f4f6; border-radius: 10px; font-size: 13px; color: #374151; }
+.sa-bw-change-btn { margin-left: auto; background: none; border: none; color: var(--sa-bw-primary, #6366f1); cursor: pointer; font-size: 12px; font-weight: 600; }
+.sa-bw-error { background: #fef2f2; border: 1px solid #fecaca; color: #dc2626; padding: 10px 14px; border-radius: 8px; font-size: 13px; }
+.sa-bw-field { display: flex; flex-direction: column; gap: 4px; }
+.sa-bw-field label { font-size: 13px; font-weight: 500; color: #374151; }
+.sa-bw-field input, .sa-bw-field select, .sa-bw-field textarea { padding: 10px 12px; border: 1px solid #e5e7eb; border-radius: 8px; font-size: 14px; color: #1f2937; outline: none; transition: border-color 0.15s; font-family: inherit; }
+.sa-bw-field input:focus, .sa-bw-field select:focus, .sa-bw-field textarea:focus { border-color: var(--sa-bw-primary, #6366f1); box-shadow: 0 0 0 3px rgba(99,102,241,0.1); }
+.sa-bw-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.sa-bw-submit { padding: 14px; border: none; border-radius: 10px; color: #fff; font-size: 15px; font-weight: 600; cursor: pointer; transition: opacity 0.15s; }
+.sa-bw-submit:hover { opacity: 0.9; }
+.sa-bw-submit:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* Confirmation */
+.sa-bw-confirmation { text-align: center; padding: 40px 24px; }
+.sa-bw-check { width: 56px; height: 56px; border-radius: 50%; background: #10b981; color: #fff; font-size: 28px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; }
+.sa-bw-confirmation h3 { margin: 0 0 8px; font-size: 20px; color: #1f2937; }
+.sa-bw-ref { color: #6b7280; font-size: 14px; margin: 0 0 20px; }
+.sa-bw-conf-details { background: #f9fafb; border-radius: 10px; padding: 16px; text-align: left; }
+.sa-bw-conf-details p { margin: 6px 0; font-size: 14px; color: #374151; }
+
+/* Responsive */
+@media (max-width: 480px) {
+  .sa-bw-root { border-radius: 0; border: none; box-shadow: none; }
+  .sa-bw-slots-grid { grid-template-columns: repeat(2, 1fr); }
+  .sa-bw-row { grid-template-columns: 1fr; }
+}
